@@ -1,3 +1,14 @@
-const studentName: string = "Muhammad Abdullah";
+import{Student} from "./types.js"
 
-console.log(studentName);
+import {getStudentResult} from "./result.js"
+
+const student : Student = {
+  name: "Abdullah",
+    english: 80,
+      math: 90,
+        computer: 95
+        };
+
+        const result = getStudentResult(student)
+
+        console.log(result)
